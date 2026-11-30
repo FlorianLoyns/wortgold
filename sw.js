@@ -1,5 +1,5 @@
 // Service Worker für Offline-Nutzung
-const CACHE = "wortgold-v6";
+const CACHE = "wortgold-v7";
 const FILES = [
   "./",
   "index.html",
